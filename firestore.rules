@@ -1,0 +1,104 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net: Default Deny All
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper Functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    // User Profile Rules
+    match /users/{userId} {
+      allow get: if isOwner(userId);
+      allow list: if false; // Deny user list scraping
+      allow create: if isOwner(userId) && isValidId(userId)
+                    && incoming().userId == userId
+                    && incoming().email is string && incoming().email.size() <= 256;
+      allow update: if isOwner(userId)
+                    && incoming().userId == existing().userId
+                    && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'lastLoginAt']);
+      allow delete: if isOwner(userId);
+
+      // User Conversations Subcollection
+      match /conversations/{conversationId} {
+        allow get, list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(conversationId)
+                      && incoming().userId == userId
+                      && incoming().conversationId == conversationId
+                      && incoming().title is string && incoming().title.size() <= 256;
+        allow update: if isOwner(userId)
+                      && incoming().userId == existing().userId
+                      && incoming().conversationId == existing().conversationId
+                      && incoming().diff(existing()).affectedKeys().hasOnly(['title', 'messages', 'updatedAt']);
+        allow delete: if isOwner(userId);
+      }
+
+      // Generated Videos Subcollection (gemini-omni-1.1-flash animations)
+      match /videos/{videoId} {
+        allow get, list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(videoId)
+                      && incoming().userId == userId
+                      && incoming().videoId == videoId
+                      && incoming().prompt is string && incoming().prompt.size() <= 2048
+                      && (incoming().aspectRatio == '16:9' || incoming().aspectRatio == '9:16');
+        allow update: if isOwner(userId)
+                      && incoming().userId == existing().userId
+                      && incoming().videoId == existing().videoId
+                      && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'videoUrl']);
+        allow delete: if isOwner(userId);
+      }
+
+      // Science Records Subcollection (Proteins, Genomics, Chemistry, Pathways)
+      match /science/{recordId} {
+        allow get, list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(recordId)
+                      && incoming().userId == userId
+                      && incoming().recordId == recordId
+                      && incoming().identifier is string && incoming().identifier.size() <= 128
+                      && incoming().category is string;
+        allow update: if isOwner(userId)
+                      && incoming().userId == existing().userId
+                      && incoming().recordId == existing().recordId
+                      && incoming().diff(existing()).affectedKeys().hasOnly(['title', 'data']);
+        allow delete: if isOwner(userId);
+      }
+
+      // Universal Files Subcollection (100+ Formats)
+      match /files/{fileId} {
+        allow get, list: if isOwner(userId);
+        allow create: if isOwner(userId) && isValidId(fileId)
+                      && incoming().userId == userId
+                      && incoming().fileId == fileId
+                      && incoming().name is string && incoming().name.size() <= 256
+                      && incoming().format is string && incoming().format.size() <= 32;
+        allow update: if isOwner(userId)
+                      && incoming().userId == existing().userId
+                      && incoming().fileId == existing().fileId
+                      && incoming().diff(existing()).affectedKeys().hasOnly(['content', 'name', 'format', 'updatedAt', 'size']);
+        allow delete: if isOwner(userId);
+      }
+    }
+  }
+}

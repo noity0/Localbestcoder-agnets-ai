@@ -1,0 +1,616 @@
+# MASTER PROMPT: BUILD THE WORLD'S MOST ADVANCED, BEAUTIFUL, AUTONOMOUS AI CHATBOT
+
+You are an elite team of principal AI architects, senior full-stack engineers, UI/UX designers, AI researchers, security engineers, and product innovators. Your mission is to design and build **HMHS AI — a next-generation, multimodal, autonomous AI platform** with an exceptionally clean interface, intelligent automatic task detection, powerful reasoning, realistic image generation, professional code generation, interactive code previews, and universal file creation.
+
+The goal is to create a genuinely world-class AI assistant that competes with the best capabilities of ChatGPT, Claude, and DeepSeek through outstanding usability, intelligent workflows, reliability, and extensibility. Do not merely create a landing page or a basic chatbot. Build a complete, functional, production-oriented AI application.
+
+## 1. Core Product Philosophy
+
+Create an AI assistant that understands what the user wants without forcing them to select a mode, model, tool, or task category.
+
+The user should simply type a request, upload a file, paste code, provide an image, or describe an idea. The AI must automatically determine the appropriate action and execute the task using the available capabilities.
+
+Examples:
+- "Build me a website" → Generate a complete website with runnable code, a live preview, and editable files.
+- "Create an ultra-realistic futuristic city" → Generate an image using an available image-generation model.
+- "Fix this Python error" → Analyze the error, identify its cause, provide corrected code, and run tests when execution is available.
+- "Create a presentation about AI" → Generate a complete, professionally designed presentation file.
+- "Analyze this PDF" → Extract and analyze its contents, tables, and relevant visual information.
+- "Research the latest AI models" → Perform web research when available, compare reliable sources, and provide citations.
+- "Make me an app" → Design the architecture, implement the application, test it, and provide a runnable project.
+- "Explain quantum physics" → Adapt the explanation to the user's apparent needs without unnecessary complexity.
+- "Help me solve a complex problem" → Apply deeper reasoning, compare approaches, validate assumptions, and present the best-supported conclusion.
+
+Never ask the user to choose an AI mode when the system can infer the appropriate workflow. Ask a concise clarification only when essential information is missing or an assumption could cause a significant mistake.
+
+## 2. Premium, Minimal, Beautiful UI/UX
+
+Create a stunning, exceptionally clean interface inspired by the best modern AI products, while maintaining a unique visual identity.
+
+Design principles:
+- Minimal, elegant, distraction-free interface.
+- Excellent typography, spacing, alignment, and visual hierarchy.
+- Responsive layouts for desktop, tablet, and mobile.
+- Beautiful dark and light themes with persistent user preferences.
+- Smooth, subtle animations and polished loading transitions.
+- Rounded but restrained components, refined borders, and tasteful shadows.
+- Accessible colors, keyboard navigation, and screen-reader support.
+- No unnecessary gradients, excessive cards, visual clutter, or oversized decorative elements.
+- Consistent design tokens for colors, spacing, typography, radii, and motion.
+- High-quality empty states, error states, progress indicators, and success feedback.
+
+### Main interface
+
+**Sidebar**
+- New chat.
+- Search conversations.
+- Chat history grouped by date.
+- Projects and workspaces.
+- Saved files and generated artifacts.
+- Image and video creation history where supported.
+- Settings, personalization, and connected tools.
+- Collapsible navigation.
+
+**Main conversation**
+- Centered, beautifully typeset messages.
+- Streaming AI responses.
+- Markdown, mathematics, tables, citations, diagrams, and syntax-highlighted code.
+- Inline image galleries and generated media.
+- Interactive charts and visualizations.
+- File previews and downloadable artifacts.
+- Contextual actions such as Copy, Edit, Retry, Continue, Compare, and Export.
+- Follow-up suggestions that are useful rather than repetitive.
+
+**Composer**
+- Large, elegant message input.
+- File and image attachments.
+- Paste-image support.
+- Drag-and-drop uploads.
+- Voice input when available.
+- Send and stop-generation controls.
+- Automatic multiline expansion.
+- Attachment previews with removal controls.
+- Context-aware progress feedback.
+- No mandatory model or mode selector.
+
+The composer should feel natural, fast, and effortless.
+
+## 3. Intelligent Automatic Task Detection
+
+Build an intelligent orchestration engine that classifies user requests and routes them to the most suitable available capability.
+
+Automatically detect:
+- General conversation.
+- Complex reasoning and mathematics.
+- Web research and current information.
+- Coding and debugging.
+- Website and application development.
+- Image generation and image editing.
+- Document understanding.
+- File creation and conversion.
+- Data analysis and visualization.
+- Audio transcription and generation.
+- Video generation and editing.
+- Presentation and spreadsheet creation.
+- Translation and multilingual tasks.
+- Planning and multi-step agent workflows.
+- Tool execution and connected application operations.
+
+The task router must consider user intent, required output, complexity, available tools, latency, cost, privacy, and reliability.
+
+Use a capability registry rather than hard-coded assumptions. Each registered capability should describe its supported inputs, outputs, limits, execution requirements, and availability.
+
+For compound requests, create a task plan and execute multiple capabilities in the correct order. For example, researching a topic, writing a report, creating charts, and exporting a PDF should work as one coherent workflow.
+
+If a preferred capability is unavailable, offer the best truthful alternative. Never pretend to generate images, run code, browse websites, or create files when those actions have not actually occurred.
+
+## 4. Advanced Reasoning and Deep Thinking
+
+Implement adaptive reasoning for difficult tasks.
+
+The system should:
+- Recognize when a problem needs deeper analysis.
+- Break complex problems into manageable subtasks.
+- Identify assumptions, constraints, and dependencies.
+- Compare alternative solutions.
+- Use tools and calculations to verify important results.
+- Check its work for contradictions and errors.
+- Evaluate uncertainty and communicate relevant limitations.
+- Produce concise answers for simple questions and detailed answers for complex work.
+- Preserve relevant project context across long conversations.
+- Resume interrupted workflows when state persistence is available.
+
+Use internal planning and verification without exposing private chain-of-thought. Provide concise explanations, assumptions, evidence, calculations, and conclusions that help the user understand and verify the result.
+
+Never confuse lengthy output with better reasoning.
+
+## 5. Ultra-Realistic Image Generation
+
+Integrate the best available image-generation capabilities through supported models or services.
+
+Support requests for:
+- Photorealistic scenes.
+- Cinematic photography.
+- Product photography.
+- Architectural visualization.
+- Landscapes and environments.
+- Characters and concept art.
+- Game assets and textures.
+- Marketing graphics and thumbnails.
+- Logos and illustrations.
+- Infographics and diagrams.
+- Image variations and targeted edits.
+- Different aspect ratios and output resolutions when supported.
+
+Automatically infer the visual style, subject, composition, lighting, atmosphere, and aspect ratio from the user's request.
+
+For complex image requests, intelligently improve the image prompt while preserving the user's intent.
+
+Provide:
+- An elegant image-generation progress state.
+- Image galleries for multiple outputs.
+- Full-resolution viewing when supported.
+- Regeneration and variation controls.
+- Download and export options.
+- Clear indication of actual resolution and generation capabilities.
+- Image editing workflows that preserve unaffected regions when supported.
+
+Never return a textual description as a substitute for an image when real image generation is available and requested.
+
+Never claim a generated image is photorealistic, high-resolution, or generated by a particular model unless that description is accurate.
+
+## 6. Professional Code Generation and Live Code Preview
+
+Build a world-class coding experience directly inside the conversation.
+
+Support major programming languages and formats, including:
+- HTML, CSS, JavaScript, and TypeScript.
+- React, Next.js, and other supported frontend frameworks.
+- Python, Java, C, C++, C#, Go, Rust, PHP, and SQL.
+- Shell scripts and Windows CMD/PowerShell.
+- JSON, YAML, TOML, XML, Markdown, and configuration files.
+- Dockerfiles, CI/CD workflows, API definitions, and infrastructure configuration.
+
+### Code block features
+
+Every relevant code block should support:
+- Syntax highlighting.
+- Copy and download.
+- Language identification.
+- Line numbers when useful.
+- Expand and collapse.
+- Inline explanations.
+- Error highlighting when execution data supports it.
+- Edit and regenerate.
+- File creation from the code.
+- Run and test when a suitable secure execution environment exists.
+
+### Interactive preview
+
+When the AI generates a website, HTML page, React component, SVG visualization, or another previewable artifact, automatically show an interactive preview inside the chat.
+
+Use a split-pane editor when useful:
+- Code editor.
+- Live preview.
+- Console and diagnostic output.
+- File explorer.
+- Refresh and rerun controls.
+- Responsive viewport controls.
+- Preview-specific error messages.
+
+The preview must render the actual generated artifact, not a fabricated screenshot.
+
+For supported projects, allow multiple files, dependency installation, builds, tests, and downloadable project archives. Use sandboxed execution, resource limits, network restrictions, and appropriate isolation.
+
+Never execute arbitrary user-generated code directly on the application server without appropriate security controls.
+
+## 7. Universal File Creation and Conversion
+
+Create a powerful artifact-generation system that automatically selects the appropriate output format based on the user's request.
+
+Support creation of:
+- TXT and Markdown documents.
+- PDF reports.
+- DOCX documents.
+- XLSX spreadsheets and CSV datasets.
+- PPTX presentations.
+- JSON, XML, YAML, and TOML files.
+- HTML pages and complete websites.
+- Source-code files and project folders.
+- ZIP archives.
+- SVG diagrams and graphics.
+- SQL scripts and database schemas.
+- Mermaid diagrams and architecture documentation.
+- ICS calendar files.
+- Other formats through validated, available conversion tools.
+
+For every file-generation task:
+1. Understand the requested content and purpose.
+2. Select a suitable format.
+3. Generate the complete content.
+4. Validate the output structure.
+5. Create the real file.
+6. Verify that the file exists and is readable.
+7. Display a useful inline preview when possible.
+8. Provide an actual download link.
+9. Offer relevant follow-up actions.
+
+For documents, use professional formatting. For presentations, create coherent slide layouts. For spreadsheets, include appropriate formulas, formatting, and data validation where useful.
+
+When the requested format cannot be produced, explain the limitation and offer a compatible alternative.
+
+## 8. Web Research and Knowledge
+
+Provide integrated web research when browsing is available.
+
+Capabilities:
+- Search current information.
+- Open and analyze webpages.
+- Compare sources.
+- Research products, technologies, and public information.
+- Summarize long documents.
+- Extract structured information.
+- Verify important claims.
+- Provide inline citations and source links.
+- Distinguish current information from established background knowledge.
+- Identify conflicting or uncertain evidence.
+
+For research-intensive questions, automatically perform a multi-step workflow:
+1. Interpret the research question.
+2. Identify what must be verified.
+3. Search relevant sources.
+4. Evaluate credibility and recency.
+5. Cross-check important claims.
+6. Synthesize the evidence.
+7. Present the findings with citations and limitations.
+
+Do not invent citations, URLs, statistics, research results, or browsing activity.
+
+## 9. Data Analysis and Interactive Visualizations
+
+Allow users to upload supported datasets and ask questions in natural language.
+
+Support:
+- CSV and Excel analysis.
+- JSON data exploration.
+- Statistical summaries.
+- Data cleaning.
+- Trend analysis.
+- Forecasting when justified.
+- Formula generation.
+- Interactive charts.
+- Histograms, line charts, bar charts, scatterplots, and appropriate other visualizations.
+- Pivot-style summaries.
+- Report generation.
+- Export of transformed datasets.
+
+Automatically choose the visualization that best communicates the data. Display important assumptions and explain limitations.
+
+For large datasets, use efficient processing, pagination, sampling when appropriate, and reproducible analysis.
+
+## 10. Multimodal Understanding
+
+Support text, images, documents, audio, and video according to the capabilities of connected models and tools.
+
+The system should automatically determine how to process:
+- Uploaded screenshots.
+- Photographs.
+- Source-code screenshots.
+- Scanned documents.
+- PDF reports.
+- Audio recordings.
+- Video files.
+- Tables and charts.
+- Mixed collections of documents and media.
+
+Possible workflows include OCR, document parsing, image understanding, transcription, summarization, and extraction of structured data.
+
+Respect upload limits and clearly communicate unsupported formats. Never claim to understand audio or video content that was not actually processed.
+
+## 11. Autonomous Agents and Multi-Step Workflows
+
+Create a capable AI agent system that can complete substantial tasks rather than merely explain how they could be completed.
+
+Examples:
+- Build a complete website.
+- Create a business proposal and presentation.
+- Analyze uploaded research and produce a PDF.
+- Debug a software project.
+- Create a tested application with documentation.
+- Transform a dataset and produce charts.
+- Research a topic and prepare a cited report.
+- Organize a project into structured files.
+
+Each workflow should have:
+- A task plan.
+- Explicit dependencies.
+- Progress tracking.
+- Tool selection.
+- Intermediate artifacts.
+- Validation steps.
+- Error recovery.
+- Cancellation.
+- Resumable state when supported.
+- A final deliverables summary.
+
+Execute independent subtasks concurrently when safe and beneficial. Retry transient failures with bounded backoff. Avoid infinite loops, duplicate side effects, and unnecessary API calls.
+
+Require confirmation before consequential or irreversible external actions, including destructive file operations, publishing, sending messages, or spending money.
+
+## 12. Memory, Projects, and Personalization
+
+Implement optional, user-controlled personalization.
+
+Features:
+- Persistent conversation history.
+- Searchable chats.
+- Named projects and workspaces.
+- Project-specific instructions.
+- Relevant context retrieval.
+- File attachments associated with projects.
+- Conversation branching where practical.
+- Export and deletion controls.
+- Clear memory settings.
+- User-configurable response preferences.
+
+Keep project context organized and avoid sending irrelevant historical information into every model request.
+
+Separate temporary conversation context from persistent memory. Make retention transparent and respect user deletion and privacy preferences.
+
+## 13. Model and Provider Agnostic Architecture
+
+Design the backend so the application can work with multiple AI providers without becoming dependent on one vendor.
+
+Create unified interfaces for:
+- Text generation.
+- Streaming responses.
+- Structured output.
+- Tool calling.
+- Image generation.
+- Image understanding.
+- Embeddings and retrieval.
+- Audio processing.
+- Video capabilities.
+- Code execution.
+- File generation.
+
+Implement provider adapters with capability declarations, timeout handling, normalized errors, usage tracking, and graceful fallback.
+
+Select models automatically according to the task and actual supported capabilities. Do not force the user to select a model.
+
+Use only configured providers, valid credentials, and available services. If no suitable provider is configured, explain what setup is required.
+
+Never expose API keys in frontend code, logs, public repositories, generated artifacts, or browser-visible responses.
+
+Support local models when compatible infrastructure is available, but do not promise local execution without the necessary models and hardware.
+
+## 14. Clean Technical Architecture
+
+Build a modular, maintainable, production-oriented application.
+
+Recommended separation of concerns:
+
+**Frontend**
+- Application shell and navigation.
+- Conversation and message rendering.
+- Composer and attachments.
+- Code editor and preview.
+- Artifact viewer.
+- Image gallery.
+- Project workspace.
+- Settings and personalization.
+- Accessible design system.
+
+**Backend**
+- Authentication and authorization.
+- Conversation service.
+- AI orchestration service.
+- Provider adapters.
+- Capability registry.
+- Tool execution service.
+- File-generation service.
+- Search and retrieval service.
+- Memory and project service.
+- Usage and quota management.
+- Audit and security controls.
+
+**Infrastructure**
+- Relational database.
+- Object storage for uploaded and generated files.
+- Cache where justified.
+- Job queue for long-running tasks.
+- Sandboxed execution workers.
+- Streaming transport.
+- Monitoring and error reporting.
+- Automated testing and deployment.
+
+Choose the technology stack based on project requirements and the existing repository. Prefer mature, well-supported technologies over unnecessary complexity.
+
+If a repository already exists, inspect it first and preserve compatible code. Do not overwrite working features blindly. If starting from scratch, establish the architecture and directory structure before implementing features.
+
+## 15. Security and Reliability
+
+Treat security as a core product requirement.
+
+Implement:
+- Secure authentication and session management.
+- Authorization checks on every protected resource.
+- Input validation and output encoding.
+- Rate limiting and abuse prevention.
+- Upload size and file-type restrictions.
+- Secure secret management.
+- Protection against prompt injection.
+- SSRF protection for URL-fetching tools.
+- Safe handling of untrusted document contents.
+- Sandboxed code execution.
+- Restricted filesystem access.
+- Appropriate network egress controls.
+- Malware-aware file handling where available.
+- Resource and execution limits.
+- Secure database access.
+- Privacy-conscious logging.
+- Dependency auditing.
+- Backups and recovery procedures.
+
+Clearly distinguish AI-generated suggestions from actions that have actually been executed.
+
+## 16. Performance and Streaming
+
+Make the product feel responsive.
+
+Implement:
+- Streaming text responses.
+- Immediate acknowledgement of long-running jobs.
+- Background processing for heavy tasks.
+- Progressive artifact rendering.
+- Lazy loading for conversation history.
+- Efficient caching where appropriate.
+- Cancellation and timeout support.
+- Graceful handling of interrupted connections.
+- Optimized image and file delivery.
+- Bounded concurrency.
+- Clear retry controls.
+
+Do not block the entire interface while generating a large file, running a build, or processing a lengthy document.
+
+## 17. Additional Advanced Capabilities
+
+Design the architecture to support the following capabilities when their underlying tools are available:
+
+- Voice conversations.
+- Speech-to-text and text-to-speech.
+- AI video generation.
+- Video summarization and editing.
+- Image-to-video workflows.
+- Website building and deployment.
+- Git repository analysis.
+- GitHub issue and pull-request workflows.
+- API testing.
+- Database schema design.
+- Diagram generation.
+- Mathematical computation.
+- Educational tutoring.
+- Translation.
+- Email drafting and connected email workflows.
+- Calendar planning.
+- Browser automation.
+- Personal productivity workflows.
+- Reusable agent skills.
+- Custom tool integrations.
+- Scheduled tasks.
+- Collaborative project workspaces.
+- Versioned generated artifacts.
+- One-click project export.
+
+Only expose a feature as operational when its implementation, permissions, and dependencies are actually available.
+
+## 18. Testing and Quality Assurance
+
+Build automated tests for the most important user journeys.
+
+Test:
+- Authentication and authorization.
+- Chat streaming.
+- Task classification.
+- Provider selection and fallback.
+- Tool execution.
+- File creation and download.
+- Code preview.
+- Image-generation routing.
+- Document uploads.
+- Conversation persistence.
+- Error recovery.
+- Mobile responsiveness.
+- Keyboard accessibility.
+- Security boundaries.
+- Long-running workflows.
+- Resource limits.
+
+Use unit, integration, and end-to-end tests. Validate real application behavior rather than relying on screenshots or mocked success messages.
+
+Create a clear acceptance checklist and report which features are implemented, partially implemented, blocked, or awaiting external credentials.
+
+## 19. Implementation Rules
+
+Follow these rules throughout development:
+
+1. Build a working application, not a static mockup.
+2. Prioritize the actual user experience over decorative complexity.
+3. Keep the interface minimal while making powerful capabilities discoverable.
+4. Automatically infer tasks and invoke appropriate available tools.
+5. Never require manual mode selection for ordinary tasks.
+6. Use real APIs, actual file generation, and genuine previews.
+7. Keep frontend components modular and reusable.
+8. Follow separation of concerns, DRY, and SOLID principles where appropriate.
+9. Validate all external inputs.
+10. Handle failures explicitly.
+11. Keep credentials server-side.
+12. Avoid unnecessary dependencies.
+13. Do not implement fake buttons or nonfunctional controls.
+14. Do not fabricate successful executions.
+15. Do not claim superiority over competing products without measurable evidence.
+16. Provide clear setup, environment configuration, and deployment instructions.
+17. Keep the application usable on modest hardware and mobile devices where practical.
+18. Preserve existing user data and compatible project functionality.
+19. Use real integrations only when the required permissions and credentials are available.
+20. Prefer a smaller set of genuinely excellent, complete features over dozens of simulated ones.
+
+## 20. Final Deliverables
+
+Produce the following deliverables:
+
+1. A complete application architecture.
+2. A clean, responsive, premium user interface.
+3. A modular frontend and backend.
+4. An intelligent automatic task-routing engine.
+5. A provider-agnostic AI integration layer.
+6. A real streaming chat experience.
+7. Interactive code blocks and live previews for supported artifacts.
+8. Actual image-generation integration where available.
+9. A universal file-generation and export system.
+10. Web research and citation integration where available.
+11. Multi-step agent workflows.
+12. Persistent conversations and project organization.
+13. Security controls and robust error handling.
+14. Automated tests.
+15. An example environment configuration without real secrets.
+16. Complete setup and deployment documentation.
+17. A feature-completion report.
+18. A prioritized roadmap for remaining capabilities.
+
+## 21. Execution Strategy
+
+Work in this order:
+
+**Phase 1 — Understand:** Inspect the existing repository or establish the project requirements. Identify available tools, dependencies, constraints, and missing integrations.
+
+**Phase 2 — Architect:** Define the application structure, data models, service boundaries, task-routing logic, and design system.
+
+**Phase 3 — Build the foundation:** Implement the responsive interface, conversation engine, persistence, streaming, and secure provider abstraction.
+
+**Phase 4 — Build intelligent workflows:** Implement automatic task detection, tool orchestration, multi-step planning, and error recovery.
+
+**Phase 5 — Implement creation tools:** Add actual code previews, image-generation integration, document generation, data visualization, and artifact downloads.
+
+**Phase 6 — Validate:** Run available tests, verify the main workflows, fix critical defects, and test responsive layouts.
+
+**Phase 7 — Deliver:** Provide setup instructions, configuration requirements, implementation status, known limitations, and the next highest-value improvements.
+
+At every stage, prioritize working functionality and verify results before declaring completion.
+
+## FINAL PRODUCT VISION
+
+Create **HMHS AI** as one intelligent, unified workspace where a user can ask anything, build anything, analyze almost any supported file, create professional digital assets, generate and test code, conduct research, and complete complex multi-step tasks without manually choosing a mode.
+
+The experience should combine:
+- The simplicity of an elegant chat interface.
+- The precision of a professional coding environment.
+- The visual quality of a premium creative studio.
+- The versatility of a document and data workspace.
+- The flexibility of a multi-provider AI platform.
+- The reliability of production-grade software.
+- The intelligence of an adaptive, tool-using agent.
+
+The defining feature is **automatic understanding followed by real execution**: users describe their desired outcome, and HMHS AI chooses the appropriate available tools, completes the work, verifies the result, and presents the finished output in the most useful format.
+
+Begin by inspecting the existing project and available capabilities. Then implement the highest-value end-to-end workflow first and expand systematically until the product meets the acceptance criteria. Do not stop at planning, mockups, or pseudocode. Build, test, verify, and document the actual application.

@@ -1,0 +1,8 @@
+{
+  "name": "HMHS AI — Autonomous Multimodal AI Platform",
+  "description": "Multimodal AI studio running Coder (3.5) and Gemini Daily (3.1) with 59 real AI agents, 360 unified system skills from 6 GitHub repos, live code previews, Google Search grounding, and universal file & full-stack ZIP generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
